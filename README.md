@@ -1,243 +1,531 @@
-<div align="center">
+<!--
+===============================================================================
+ PREMIUM GITHUB PROFILE README
+ Replace every value inside {{ }} with your own information.
+===============================================================================
+-->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:00C9FF,50:3A7BD5,100:6A11CB&text=Malathy%20Annamalai&fontColor=ffffff&fontSize=50&fontAlignY=38&animation=fadeIn&desc=Data%20Engineer%20%7C%20Cloud%20Enthusiast%20%7C%20ETL%20Developer&descAlignY=58"/>
-
-# 👋 Hello World!
-
-### 💙 Turning Raw Data into Business Intelligence
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&duration=2500&pause=900&color=00CFFF&center=true&vCenter=true&width=750&lines=Data+Engineer;ETL+Developer;SQL+%7C+MongoDB+Expert;Python+Automation;AWS+Cloud+Learner;Analytics+%26+Reporting;Always+Learning+🚀"/>
-
-<p>
-
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=blue"/>
-
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0F172A,35:2563EB,70:7C3AED,100:06B6D4&text={{YOUR%20NAME}}&fontColor=FFFFFF&fontSize=48&fontAlignY=38&animation=fadeIn&desc=AI%20Engineer%20•%20Backend%20Developer%20•%20DevOps%20Enthusiast&descAlignY=58"/>
 </p>
 
-</div>
+<h1 align="center">
+{{MALATHY ANNAMALAI}}
+</h1>
+
+<p align="center">
+<b>AI Engineer • Backend Engineer • Cloud Native Developer • Kubernetes Enthusiast</b>
+</p>
+
+<p align="center">
+<img src="https://readme-typing-svg.herokuapp.com?font=Inter&weight=600&size=22&duration=3500&pause=900&color=38BDF8&center=true&vCenter=true&width=900&lines=Building+Production-Grade+AI+Systems;Cloud+Native+Architecture+%7C+Python+%7C+Kubernetes;Backend+Engineering+%7C+DevOps+Automation;Always+Learning.+Always+Building."/>
+</p>
 
 ---
 
-# 💫 About Me
+<p align="center">
 
-```yaml
-Name: Malathy Annamalai
+<a href="https://github.com/{{username}}">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-Role:
-   Data Engineer
+<a href="https://linkedin.com/in/{{linkedin}}">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
 
-Working With:
-   - ETL Pipelines
-   - Healthcare Data
-   - Cloud Technologies
-   - Database Optimization
-   - Data Migration
+<a href="mailto:{{email}}">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-Current Goal:
-   Building scalable data solutions on AWS
+<a href="{{portfolio}}">
+<img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel"/>
+</a>
 
-Learning:
-   AWS • Python • Docker • Airflow • Spark
+<a href="{{resume}}">
+<img src="https://img.shields.io/badge/Resume-2563EB?style=for-the-badge&logo=readthedocs&logoColor=white"/>
+</a>
 
-Fun Fact:
-   Coffee + SQL = Happiness ☕
+</p>
+
+<p align="center">
+
+<img src="https://komarev.com/ghpvc/?username={{username}}&style=for-the-badge&color=0ea5e9"/>
+
+<img src="https://img.shields.io/badge/Location-India-111827?style=for-the-badge&logo=googlemaps"/>
+
+<img src="https://img.shields.io/badge/Open%20To-Opportunities-success?style=for-the-badge"/>
+
+</p>
+
+---
+
+# Glass Profile
+
+<table>
+
+<tr>
+
+<td width="62%">
+
+### About Me
+
+I'm an engineer passionate about designing **production-grade AI platforms**, **distributed backend systems**, and **cloud-native applications**.
+
+I enjoy transforming complex infrastructure into reliable, scalable, and elegant software.
+
+#### Current Focus
+
+- AI Agents
+- Kubernetes Automation
+- Backend Engineering
+- Python Architecture
+- LLM Applications
+- Cloud Native Systems
+
+#### Currently Learning
+
+- Advanced Kubernetes
+- Multi-Agent AI
+- Vector Databases
+- MLOps
+- Distributed Systems
+- Event-Driven Architecture
+
+#### Career Goal
+
+Build intelligent developer tools that combine AI, automation, and scalable cloud infrastructure.
+
+</td>
+
+<td>
+
+<img src="https://github-readme-stats.vercel.app/api?username={{username}}&show_icons=true&hide_border=true&theme=transparent"/>
+
+</td>
+
+</tr>
+
+</table>
+
+---
+
+# Technology Universe
+
+## Languages
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,go,bash"/>
+
+</p>
+
+---
+
+## Backend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=fastapi,django,nodejs,flask"/>
+
+</p>
+
+---
+
+## Frontend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind"/>
+
+</p>
+
+---
+
+## Databases
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,redis"/>
+
+</p>
+
+---
+
+## AI / ML
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
+
+<img src="https://img.shields.io/badge/LangChain-black?style=flat-square"/>
+
+<img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai"/>
+
+<img src="https://img.shields.io/badge/HuggingFace-FFD21F?style=flat-square&logo=huggingface&logoColor=black"/>
+
+</p>
+
+---
+
+## Cloud
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=aws,azure,gcp"/>
+
+</p>
+
+---
+
+## DevOps
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,terraform,ansible,jenkins,githubactions"/>
+
+</p>
+
+---
+
+## Tools
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=git,vscode,linux,postman,powershell"/>
+
+</p>
+
+---
+
+# Current Focus
+
+| Area | Status |
+|-------|--------|
+| AI Kubernetes Troubleshooting Agent | Building |
+| Agentic AI Systems | Active |
+| Cloud Native Backend | Active |
+| Distributed Python Services | Active |
+| Kubernetes Operators | Learning |
+| Vector Databases | Research |
+| Open Source Contributions | Ongoing |
+
+---
+
+# Featured Projects
+
+<table>
+
+<tr>
+
+<td width="50%">
+
+## AI Kubernetes Troubleshooting Agent
+
+Production-ready AI platform that diagnoses Kubernetes clusters using LLM-powered reasoning.
+
+**Stack**
+
+Python • FastAPI • Kubernetes • Docker • LangChain • AI
+
+![Status](https://img.shields.io/badge/Status-Active-success)
+
+[GitHub](https://github.com/{{username}}/{{repo}})
+
+[Documentation](#)
+
+[Demo](#)
+
+</td>
+
+<td width="50%">
+
+## Intelligent Backend Platform
+
+Scalable backend architecture featuring authentication, APIs, observability, caching and automation.
+
+**Stack**
+
+Python • FastAPI • PostgreSQL • Redis • Docker
+
+![Status](https://img.shields.io/badge/Status-Production-blue)
+
+[GitHub](https://github.com/{{username}}/{{repo}})
+
+[Documentation](#)
+
+[Demo](#)
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>
+
+## AI Automation Suite
+
+Developer productivity tools powered by LLMs.
+
+Python • OpenAI • LangChain • Kubernetes
+
+</td>
+
+<td>
+
+## Cloud Native Templates
+
+Production-grade DevOps starter templates.
+
+Terraform • Docker • Kubernetes
+
+</td>
+
+</tr>
+
+</table>
+
+---
+
+# Engineering Timeline
+
+```text
+2022 ───────────── Started Professional Development
+
+2023 ───────────── Backend Engineering
+
+2024 ───────────── Cloud & DevOps
+
+2025 ───────────── Kubernetes & Automation
+
+2026 ───────────── AI Systems • LLM Engineering • Agentic AI
+
+Next ───────────── Distributed AI Platforms
 ```
 
 ---
 
-# 🚀 Tech Universe
-
-## ☁️ Cloud
-
-<p>
-<img src="https://skillicons.dev/icons?i=aws"/>
-</p>
-
----
-
-## 💻 Programming
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=python"/>
-
-</p>
-
----
-
-## 🗄 Database
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb"/>
-
-</p>
-
----
-
-## ⚙️ Data Engineering
-
-<p>
-
-<img src="https://img.shields.io/badge/ETL-0052CC?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Data_Migration-00A8E8?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Data_Validation-2E8B57?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Performance_Tuning-orange?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/MIS_Reporting-red?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Healthcare_Data-purple?style=for-the-badge"/>
-
-</p>
-
----
-
-## 🐍 Python Ecosystem
-
-<p>
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
-
-<img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/OpenPyXL-217346?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/PyMongo-47A248?style=for-the-badge&logo=mongodb"/>
-
-<img src="https://img.shields.io/badge/Requests-000000?style=for-the-badge"/>
-
-</p>
-
----
-
-## ☁ AWS
-
-<p>
-
-<img src="https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3"/>
-
-<img src="https://img.shields.io/badge/AWS_Lambda-FF9900?style=for-the-badge&logo=awslambda"/>
-
-<img src="https://img.shields.io/badge/Amazon_RDS-527FFF?style=for-the-badge&logo=amazonrds"/>
-
-<img src="https://img.shields.io/badge/Amazon_EC2-FF9900?style=for-the-badge&logo=amazonec2"/>
-
-<img src="https://img.shields.io/badge/CloudWatch-FF4F8B?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/IAM-DD344C?style=for-the-badge"/>
-
-</p>
-
----
-
-## 🎨 Design Tools
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=figma"/>
-
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva"/>
-
-</p>
-
----
-
-## 🛠 Development Tools
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker"/>
-
-</p>
-
----
-
-# 📌 Currently Working On
-
-- ☁ AWS Cloud Projects
-- ⚡ ETL Automation
-- 📊 MongoDB Performance
-- 🐍 Python Automation
-- 📈 Dashboard Development
-- 📦 Data Warehousing
-
----
-
-# 📊 GitHub Analytics
+# GitHub Analytics
 
 <p align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username={{username}}&show_icons=true&theme=transparent&hide_border=true"/>
 
-<img width="49%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user={{username}}&theme=transparent&hide_border=true"/>
 
 </p>
 
 <p align="center">
 
-<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username={{username}}&layout=compact&theme=transparent&hide_border=true"/>
+
+<img width="45%" src="https://github-profile-trophy.vercel.app/?username={{username}}&theme=algolia&no-frame=true&margin-w=8"/>
+
+</p>
+
+<p align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username={{username}}&theme=github-compact"/>
 
 </p>
 
 ---
 
-# 🏆 Achievements
+# Contribution Graph
 
-🏅 Data Engineering
+<p align="center">
 
-🏅 ETL Development
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username={{username}}&theme=github_dark"/>
 
-🏅 SQL Optimization
+</p>
 
-🏅 MongoDB Aggregation
+<p align="center">
 
-🏅 Healthcare Analytics
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username={{username}}&theme=github_dark"/>
 
-🏅 Cloud Learning
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username={{username}}&theme=github_dark"/>
 
-🏅 Report Automation
-
----
-
-# 📈 Contribution Graph
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true"/>
+</p>
 
 ---
 
-# 🐍 Contribution Snake
+# Open Source
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
+| Metric | Status |
+|---------|--------|
+| Public Repositories | Growing |
+| Pull Requests | Active |
+| Issues Solved | Active |
+| Contributions | Weekly |
+| Community Support | Ongoing |
+| OSS Collaboration | Welcome |
 
 ---
 
-# 💡 Quote
+# Certifications
 
-> *"Great data isn't collected. It's engineered."*
+| Certification | Progress |
+|---------------|----------|
+| AWS Cloud Practitioner | Planned |
+| Kubernetes (CKA) | In Progress |
+| Docker | Completed |
+| Python Professional | Completed |
+| MongoDB | Planned |
+| Azure Fundamentals | Planned |
 
 ---
 
-<div align="center">
+# Achievement Wall
 
-### ⭐ Thanks for visiting!
+<p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:00C9FF,50:3A7BD5,100:6A11CB"/>
+<img src="https://img.shields.io/badge/Python-Expert-3776AB?style=for-the-badge&logo=python"/>
 
-</div>
+<img src="https://img.shields.io/badge/Docker-Advanced-2496ED?style=for-the-badge&logo=docker"/>
+
+<img src="https://img.shields.io/badge/Kubernetes-Cloud_Native-326CE5?style=for-the-badge&logo=kubernetes"/>
+
+<img src="https://img.shields.io/badge/FastAPI-Production-009688?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/AI-Engineer-7C3AED?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Linux-Power_User-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
+
+</p>
+
+---
+
+# Learning Roadmap
+
+```text
+✅ Python
+
+✅ Backend Engineering
+
+✅ Docker
+
+✅ REST APIs
+
+✅ SQL
+
+✅ MongoDB
+
+🔄 Kubernetes
+
+🔄 AI Agents
+
+🔄 LangChain
+
+🔄 MLOps
+
+🔄 Distributed Systems
+
+📅 Multi-Cloud
+
+📅 Rust
+
+📅 Platform Engineering
+
+📅 CNCF Ecosystem
+```
+
+---
+
+# Latest Articles
+
+<!-- Replace with your blog RSS -->
+
+- Coming Soon
+- Coming Soon
+- Coming Soon
+
+---
+
+# Talks & Workshops
+
+- Conference Talks
+- Technical Workshops
+- Community Meetups
+- YouTube Sessions
+
+---
+
+# Coding Profiles
+
+<p>
+
+<a href="https://leetcode.com/{{username}}">
+<img src="https://img.shields.io/badge/LeetCode-orange?style=for-the-badge&logo=leetcode"/>
+</a>
+
+<a href="https://www.hackerrank.com/{{username}}">
+<img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank"/>
+</a>
+
+<a href="https://codeforces.com/profile/{{username}}">
+<img src="https://img.shields.io/badge/Codeforces-445f9d?style=for-the-badge"/>
+</a>
+
+<a href="https://www.codechef.com/users/{{username}}">
+<img src="https://img.shields.io/badge/CodeChef-brown?style=for-the-badge"/>
+</a>
+
+</p>
+
+---
+
+# Daily Inspiration
+
+<p align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark"/>
+
+</p>
+
+---
+
+# Snake Animation
+
+<p align="center">
+
+<img src="https://raw.githubusercontent.com/{{username}}/{{username}}/output/github-contribution-grid-snake-dark.svg"/>
+
+</p>
+
+---
+
+# Let's Connect
+
+<p align="center">
+
+<a href="https://github.com/{{username}}">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<a href="https://linkedin.com/in/{{linkedin}}">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="{{portfolio}}">
+<img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge"/>
+</a>
+
+<a href="mailto:{{email}}">
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail"/>
+</a>
+
+</p>
+
+---
+
+<p align="center">
+
+> **"Great software is built by engineers who never stop learning."**
+
+</p>
+
+<p align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:0F172A,35:2563EB,70:7C3AED,100:06B6D4"/>
+
+</p>
