@@ -1,13 +1,16 @@
 <div align="center">
 
-# Hi 👋, I'm Malathy Annamalai
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:00C9FF,50:3A7BD5,100:6A11CB&text=Malathy%20Annamalai&fontColor=ffffff&fontSize=50&fontAlignY=38&animation=fadeIn&desc=Data%20Engineer%20%7C%20Cloud%20Enthusiast%20%7C%20ETL%20Developer&descAlignY=58"/>
 
-### 🚀 Data Engineer | ETL Developer | SQL & MongoDB Specialist
+# 👋 Hello World!
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=25&duration=3000&color=00C2FF&center=true&vCenter=true&width=700&lines=Data+Engineer;ETL+Developer;MongoDB+Expert;SQL+Performance+Optimization;Healthcare+Data+Analytics;Always+Learning+New+Technologies" />
+### 💙 Turning Raw Data into Business Intelligence
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=26&duration=2500&pause=900&color=00CFFF&center=true&vCenter=true&width=750&lines=Data+Engineer;ETL+Developer;SQL+%7C+MongoDB+Expert;Python+Automation;AWS+Cloud+Learner;Analytics+%26+Reporting;Always+Learning+🚀"/>
 
 <p>
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
+
+<a href="https://github.com/YOUR_USERNAME">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
@@ -16,12 +19,12 @@
 </a>
 
 <a href="mailto:YOUR_EMAIL">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail"/>
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
 </a>
 
-</p>
+<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=blue"/>
 
-![](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=blue)
+</p>
 
 </div>
 
@@ -29,145 +32,212 @@
 
 # 💫 About Me
 
-💻 Data Engineer with experience in ETL Development and Database Management.
+```yaml
+Name: Malathy Annamalai
 
-🔹 Designing scalable ETL pipelines
+Role:
+   Data Engineer
 
-🔹 MongoDB Aggregation Framework
+Working With:
+   - ETL Pipelines
+   - Healthcare Data
+   - Cloud Technologies
+   - Database Optimization
+   - Data Migration
 
-🔹 SQL Query Optimization
+Current Goal:
+   Building scalable data solutions on AWS
 
-🔹 Healthcare Data Analytics
+Learning:
+   AWS • Python • Docker • Airflow • Spark
 
-🔹 Report Automation
-
-🔹 Data Migration & Validation
-
-🔹 Performance Tuning
-
-🔹 Building MIS Reports
-
-🔹 Learning Cloud & Data Engineering
-
----
-
-# 🚀 Current Focus
-
-- 🔥 Advanced MongoDB Aggregations
-- ⚡ SQL Performance Optimization
-- ☁️ Cloud Data Engineering
-- 📊 Data Warehousing
-- 🤖 Python Automation
-- 📈 Dashboard Development
+Fun Fact:
+   Coffee + SQL = Happiness ☕
+```
 
 ---
 
-# 💻 Tech Stack
+# 🚀 Tech Universe
 
-### Databases
+## ☁️ Cloud
 
 <p>
-<img src="https://skillicons.dev/icons?i=mysql,mongodb"/>
+<img src="https://skillicons.dev/icons?i=aws"/>
 </p>
 
-### Languages
+---
+
+## 💻 Programming
 
 <p>
+
 <img src="https://skillicons.dev/icons?i=python"/>
+
 </p>
 
-### Tools
+---
+
+## 🗄 Database
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux"/>
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb"/>
+
 </p>
-
-### Data Engineering
-
-- ETL Development
-- Data Migration
-- Data Validation
-- MongoDB Aggregation
-- SQL Optimization
-- Report Automation
-- Healthcare Analytics
-- Performance Tuning
 
 ---
 
-# 📈 GitHub Stats
+## ⚙️ Data Engineering
+
+<p>
+
+<img src="https://img.shields.io/badge/ETL-0052CC?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Data_Migration-00A8E8?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Data_Validation-2E8B57?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Performance_Tuning-orange?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/MIS_Reporting-red?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Healthcare_Data-purple?style=for-the-badge"/>
+
+</p>
+
+---
+
+## 🐍 Python Ecosystem
+
+<p>
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
+
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
+
+<img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/OpenPyXL-217346?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/PyMongo-47A248?style=for-the-badge&logo=mongodb"/>
+
+<img src="https://img.shields.io/badge/Requests-000000?style=for-the-badge"/>
+
+</p>
+
+---
+
+## ☁ AWS
+
+<p>
+
+<img src="https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3"/>
+
+<img src="https://img.shields.io/badge/AWS_Lambda-FF9900?style=for-the-badge&logo=awslambda"/>
+
+<img src="https://img.shields.io/badge/Amazon_RDS-527FFF?style=for-the-badge&logo=amazonrds"/>
+
+<img src="https://img.shields.io/badge/Amazon_EC2-FF9900?style=for-the-badge&logo=amazonec2"/>
+
+<img src="https://img.shields.io/badge/CloudWatch-FF4F8B?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/IAM-DD344C?style=for-the-badge"/>
+
+</p>
+
+---
+
+## 🎨 Design Tools
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=figma"/>
+
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva"/>
+
+</p>
+
+---
+
+## 🛠 Development Tools
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker"/>
+
+</p>
+
+---
+
+# 📌 Currently Working On
+
+- ☁ AWS Cloud Projects
+- ⚡ ETL Automation
+- 📊 MongoDB Performance
+- 🐍 Python Automation
+- 📈 Dashboard Development
+- 📦 Data Warehousing
+
+---
+
+# 📊 GitHub Analytics
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 ---
 
-# 🏆 GitHub Trophies
+# 🏆 Achievements
 
-![](https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&margin-w=10&row=1)
+🏅 Data Engineering
 
----
+🏅 ETL Development
 
-# 📊 Contribution Graph
+🏅 SQL Optimization
 
-[![Malathy's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night)](https://github.com/YOUR_GITHUB_USERNAME)
+🏅 MongoDB Aggregation
 
----
+🏅 Healthcare Analytics
 
-# ⚡ Tools I Use
+🏅 Cloud Learning
 
-| Category | Tools |
-|-----------|--------|
-| Database | MySQL, MongoDB |
-| ETL | Data Migration, Validation |
-| IDE | VS Code |
-| Version Control | Git, GitHub |
-| OS | Linux, Windows |
-| Reporting | Excel, MIS Reports |
-| Languages | SQL, Python |
+🏅 Report Automation
 
 ---
 
-# 🌱 Currently Learning
+# 📈 Contribution Graph
 
-- Azure Data Factory
-- Apache Airflow
-- Docker
-- Spark
-- Snowflake
-- Data Warehousing
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true"/>
 
 ---
 
-# 🤝 Connect With Me
+# 🐍 Contribution Snake
 
-<p align="center">
+<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
 
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-</a>
+---
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
-</a>
+# 💡 Quote
 
-</p>
+> *"Great data isn't collected. It's engineered."*
 
 ---
 
 <div align="center">
 
-### ⭐ "Transforming Data into Meaningful Insights."
+### ⭐ Thanks for visiting!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:00C9FF,50:3A7BD5,100:6A11CB"/>
 
 </div>
