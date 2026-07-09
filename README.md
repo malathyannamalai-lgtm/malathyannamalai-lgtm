@@ -6,11 +6,11 @@
 -->
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0F172A,35:2563EB,70:7C3AED,100:06B6D4&text={{MALATHY}}&fontColor=FFFFFF&fontSize=48&fontAlignY=38&animation=fadeIn&desc=AI%20Engineer%20•%20Backend%20Developer%20•%20DevOps%20Enthusiast&descAlignY=58"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0F172A,35:2563EB,70:7C3AED,100:06B6D4&text=MALATHY&fontColor=FFFFFF&fontSize=48&fontAlignY=38&animation=fadeIn&desc=AI%20Engineer%20•%20Backend%20Developer%20•%20DevOps%20Enthusiast&descAlignY=58"/>
 </p>
 
 <h1 align="center">
-{{MALATHY}}
+MALATHY
 </h1>
 
 <p align="center">
