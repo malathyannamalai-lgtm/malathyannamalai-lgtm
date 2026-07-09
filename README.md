@@ -10,7 +10,7 @@
 </p>
 
 <h1 align="center">
-{{MALATHY ANNAMALAI}}
+{{YOUR NAME}}
 </h1>
 
 <p align="center">
